@@ -1510,12 +1510,12 @@
     {
       "id": "f9",
       "n": "Frankincense Stick + Naio Wood",
-      "e": 59.75,
-      "v": 79.67,
-      "p": 46,
-      "k": "G",
-      "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/mini_stick-duo-product-large-1720x1350.png",
+      "e": 55.75,
+      "v": 74.34,
+      "p": 47,
       "m": 30,
+      "u" : "https://prd-evo-content.doterra.com/europe/images/products/personal-care/targeted-essentials/frankincensestick-large-1720x1350.png",
+      "k" : "g",
       "productGroup": "single"
     },
     {
@@ -1532,11 +1532,11 @@
         {
       "id": "f11",
       "n": "Frankincense & Serenity Mini-Sticks",
-      "e": 42.71,
-      "v": 50.21,
+      "e": 59.75,
+      "v": 79.67,
       "p": 46,
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/mini_stick-duo-product-large-1720x1350.png",
       "k": "Kit",
-      "u": "sketch://kit?color=%238E7CC3",
       "m": 2,
       "b": "",
       "productGroup": "bundle"
