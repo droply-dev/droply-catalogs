@@ -41,6 +41,7 @@
       "m": 15,
       "productGroup": "single"
     },
+    
     {
       "id": "a3",
       "n": "Adaptiv",
@@ -293,6 +294,17 @@
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/november-sale/november-sale-2023/aluminumdiffusercaps-large-1720x1350.png",
       "m": 3,
       "productGroup": "accessory"
+    },
+    {
+      "id": "a26",
+      "n": "abode Schäumende Handseife Konzentrat",
+      "e": 27.75,
+      "v": 37,
+      "p": 19.5,
+      "k": "Ml",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/abode-handwash-conc-large-1720x1350.png",
+      "m": 237,
+      "productGroup": "single"
     },
 
     {
@@ -582,6 +594,17 @@
       "productGroup": "single"
     },
 
+    {
+      "id": "b26",
+      "n": "Baby Hair & Body Wash",
+      "e": 18,
+      "v": 24,
+      "p": 15,
+      "k": "Ml",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/personal-care/body-care/babyhairandbodywash-large-1720x1350-eu.png",
+      "m": 295,
+      "productGroup": "single"
+    },
 
     {
       "id": "c",
@@ -1220,7 +1243,7 @@
     },
     {
       "id": "d14",
-      "n": "dōTERRA Kids Collection",
+      "n": "Kids Collection",
       "e": 136.24,
       "v": 181.65,
       "p": 112,
@@ -1261,6 +1284,51 @@
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/november-sale/november-sale-2025/ceramic-ornament-medium-800x630px.png",
       "m": 1,
       "productGroup": "accessory"
+    },
+{
+      "id": "d18",
+      "n": "Daily Nutrient Pack",
+      "e": 91.25,
+      "v": 121.67,
+      "p": 50.5,
+      "k": "Kit",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/supplements/daily-nutrient-pack-large-1720x1350-rev26.png",
+      "m": 2,
+      "productGroup": "bundle"
+    },
+{
+      "id": "d19",
+      "n": "Dawn Aroma Humidifier",
+      "e": 63.75,
+      "v": 85,
+      "p": 0,
+      "k": "x",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/diffusers/dawnhumidifier-large-1720x1350.png",
+      "m": 1,
+      "productGroup": "single"
+    },
+        {
+      "id": "d20",
+      "n": "Dawn Aroma Humidifier & Air-X",
+      "e": 87.75,
+      "v": 117,
+      "p": 30,
+      "k": "Kit",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/diffusers/dawn-airx-large-1720x1350.png",
+      "m": 1,
+      "productGroup": "bundle"
+    },
+
+    {
+      "id": "d21",
+      "n": "Douglas Fir & Greek Orange Deodorant",
+      "e": 14.49,
+      "v": 19.33,
+      "p": 9,
+      "k": "G",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/personal-care/body-care/gentle-deodorant-fir-org-large-648x1350px-eu.png",
+      "m": 75,
+      "productGroup": "single"
     },
 
     {
@@ -1329,7 +1397,17 @@
       "m": 1,
       "productGroup": "bundle"
     },
-
+ {
+      "id": "e6",
+      "n": "EO Mega+ Sachets",
+      "e": 47.01,
+      "v": 62.67,
+      "p": 43.5,
+      "k": "Saches",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/supplements/eo-mega-sachet-large-1720x1350.png",
+      "m": 15,
+      "productGroup": "single"
+    },
     {
       "id": "f",
       "n": "Family Essentials Einschreibungs-Kit",
@@ -1463,6 +1541,17 @@
       "b": "",
       "productGroup": "bundle"
     },
+{
+      "id": "f12",
+      "n": "Fibre (Ballaststoffe)",
+      "e": 33.24,
+      "v": 44.33,
+      "p": 25.5,
+      "k": "G",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/supplements/doterra-fibre-1720x1350.png",
+      "m": 315,
+      "productGroup": "single"
+    },
 
 
     {
@@ -1542,7 +1631,18 @@
       "m": 15,
       "productGroup": "single"
     },
-    
+        {
+      "id": "g7",
+      "n": "GX Assist",
+      "e": 35.25,
+      "v": 46.99,
+      "p": 32,
+      "k": "Softgels",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/supplements/gx-assist-large-680x1350px-eu.png",
+      "m": 60,
+      "productGroup": "single"
+    },
+
     {
       "id": "h",
       "n": "Haarpflege-Trio",
@@ -2019,7 +2119,17 @@
       "m": 1,
       "productGroup": "bundle"
     },
-
+{
+      "id": "l16",
+      "n": "Lip Balm - Original",
+      "e": 10,
+      "v": 13.33,
+      "p": 7,
+      "k": "G",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/personal-care/spa/lip-balm-original-large-303x1350px-eu.png",
+      "m": 4.5,
+      "productGroup": "single"
+    },
 
     {
       "id": "m",
@@ -2878,6 +2988,28 @@
       "b": "",
       "productGroup": "single"
     },
+{
+      "id": "p23",
+      "n": "Plant Protein - Chocolate",
+      "e": 52.25,
+      "v": 69.67,
+      "p": 35,
+      "k": "G",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/supplements/chocolateplantprotein-large-1720x1350.png",
+      "m": 512,
+      "productGroup": "single"
+    },
+    {
+      "id": "p24",
+      "n": "Plant Protein - Vanilla",
+      "e": 52.25,
+      "v": 69.67,
+      "p": 35,
+      "k": "G",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/supplements/vanillaplantprotein-large-1720x1350.png",
+      "m": 512,
+      "productGroup": "single"
+    },
 
     {
       "id": "r",
@@ -2976,6 +3108,17 @@
       "k": "x",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/diffusers/roam-diffuser-large-852x1350-eu.png",
       "m": 1,
+      "productGroup": "single"
+    },
+{
+      "id": "r9",
+      "n": "RevitaZen+ Doppelkammerkapseln",
+      "e": 53.75,
+      "v": 71.66,
+      "p": 47,
+      "k": "Kapseln",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/supplements/revitazen--supplements-large-1720x1350.png",
+      "m": 30,
       "productGroup": "single"
     },
 
@@ -3331,6 +3474,17 @@
       "m": 125,
       "productGroup": "single"
     },
+     {
+      "id": "s32",
+      "n": "sun Face & Body Mineral Sunscreen Stick",
+      "e": 35.5,
+      "v": 47.33,
+      "p": 26,
+      "k": "G",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/personal-care/sun-care/sun-faceandbodystick-large-1720x1350.png",
+      "m": 50,
+      "productGroup": "single"
+    },
     {
       "id": "t",
       "n": "Tamer",
@@ -3462,6 +3616,28 @@
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2024/bright-and-cosy-trio-seasonal2024-large-1720x1350.png",
       "m": 1,
       "productGroup": "bundle"
+    },
+{
+      "id": "t12",
+      "n": "TerraShield Spray",
+      "e": 26.25,
+      "v": 35,
+      "p": 24,
+      "k": "Ml",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/blends/terrashield-spray-large-282x1350px-eu.png",
+      "m": 30,
+      "productGroup": "single"
+    },
+{
+      "id": "t13",
+      "n": "TriEase Softgels",
+      "e": 30.25,
+      "v": 40.33,
+      "p": 28,
+      "k": "Softgels",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/blends/trieasesoftgels-rev25-large-1720x1350.png",
+      "m": 60,
+      "productGroup": "single"
     },
 
     {
@@ -3597,7 +3773,17 @@
       "m": 4,
       "productGroup": "single"
     },
-
+{
+      "id": "v12",
+      "n": "vEO Mega",
+      "e": 75,
+      "v": 99.99,
+      "p": 67,
+      "k": "Softgels",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/supplements/veo-mega-large-1720x1350.png",
+      "m": 120,
+      "productGroup": "single"
+    },
 
     {
       "id": "w",
