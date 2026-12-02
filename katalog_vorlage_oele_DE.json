@@ -1935,8 +1935,8 @@
     {
       "id": "k1",
       "n": "Kurkuma Doppelkammerkapseln",
-      "e": 50.25,
-      "v": 67.01,
+      "e": 45.25,
+      "v": 60.34,
       "p": 34.5,
       "k": "Kapseln",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/single-oils/turmericcapsules-large-1720x1350.png",
@@ -3419,17 +3419,7 @@
       "m": 15,
       "productGroup": "single"
     },
-    {
-      "id": "s27",
-      "n": "sun Mineralischer Sonnenschutz – Feuchtigkeitspflege",
-      "e": 40.5,
-      "v": 53.99,
-      "p": 26,
-      "k": "Ml",
-      "u": "https://prd-evo-content.doterra.com/europe/images/products/personal-care/sun-care/sun_face_moisturiser-large-1720x1350.png",
-      "m": 50,
-      "productGroup": "single"
-    },
+   
     {
       "id": "s28",
       "n": "SuperMint",
