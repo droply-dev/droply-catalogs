@@ -734,7 +734,7 @@
       "v": 85,
       "p": 0,
       "k": "Öl",
-      "u": "",
+      "u": "sketch://oil?color=%23B56576",
       "m": 5,
       "productGroup": "single"
     },
@@ -811,7 +811,7 @@
       "v": 27.67,
       "p": 0,
       "k": "Öl",
-      "u": "",
+      "u": "sketch://oil?color=%23E5989B",
       "m": 10,
       "productGroup": "single"
     },
@@ -901,7 +901,7 @@
       "v": 43.33,
       "p": 0,
       "k": "Öl",
-      "u": "",
+      "u": "sketch://oil?color=%237B9E89",
       "m": 5,
       "productGroup": "single"
     },
@@ -1510,9 +1510,9 @@
     {
       "id": "f9",
       "n": "Frankincense Stick + Naio Wood",
-      "e": 55.75,
-      "v": 74.34,
-      "p": 47,
+      "e": 59.75,
+      "v": 79.67,
+      "p": 46,
       "k": "G",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/personal-care/targeted-essentials/frankincensestick-large-1720x1350.png",
       "m": 30,
@@ -1561,7 +1561,7 @@
       "v": 62,
       "p": 0,
       "k": "Öl",
-      "u": "",
+      "u": "sketch://oil?color=%236B8E23",
       "m": 5,
       "productGroup": "single"
     },
@@ -2399,11 +2399,11 @@
         {
       "id": "m24",
       "n": "Myst Diffuser & Mālama",
-      "e": 49.38,
-      "v": 58.19,
+      "e": 69.25,
+      "v": 92.33,
       "p": 100,
       "k": "Kit",
-      "u": "sketch://kit?color=%23B5895A",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/diffusers/myst-diffuser-malama-15ml-large-1720x1350.png?color=%23B5895A",
       "m": 2,
       "b": "",
       "productGroup": "bundle"
@@ -2461,7 +2461,7 @@
       "v": 31.67,
       "p": 0,
       "k": "Öl",
-      "u": "",
+      "u": "sketch://oil?color=%236D597A",
       "m": 10,
       "productGroup": "single"
     },
@@ -3080,8 +3080,8 @@
     {
       "id": "r5",
       "n": "Rose Hand Lotion",
-      "e": 23.25,
-      "v": 31,
+      "e": 24,
+      "v": 32,
       "p": 0,
       "k": "ml",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/personal-care/spa/rose-hand-lotion-large-498x1350px-eu.png",
@@ -3848,9 +3848,9 @@
       "v": 44.99,
       "p": 32.5,
       "k": "Öl",
-      "u": "sketch://oil?color=%23B8336A",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/blends/winterberry-15ml-product-large-1720x1350.png?color=%23B8336A",
       "m": 15,
-      "b": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/blends/winterberry-15ml-product-large-1720x1350.png",
+      "b": "",
       "productGroup": "single"
     },
     {
