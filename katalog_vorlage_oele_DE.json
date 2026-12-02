@@ -1810,6 +1810,17 @@
       "productGroup": "bundle"
     },
 
+    {
+      "id": "h15",
+      "n": "Hope Touch & Dankeskarte",
+      "e": 28.75,
+      "v": 38.33,
+      "p": 0,
+      "k": "Kit",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2025/hope-touch-with-post-card-large-301x1350-eu.png",
+      "m": 1,
+      "productGroup": "bundle"
+    },
 
     {
       "id": "i",
@@ -2644,11 +2655,11 @@
         {
       "id": "o17",
       "n": "Orange Bliss Honig",
-      "e": 15.83,
-      "v": 18.69,
+      "e": 20,
+      "v": 26.66,
       "p": 11.5,
       "k": "g",
-      "u": "sketch://tube?color=%23E69F24",
+      "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/orange-bliss-product-large-1720x1350.png",
       "m": 150,
       "b": "",
       "productGroup": "single"
@@ -3833,13 +3844,13 @@
         {
       "id": "w6",
       "n": "Winterberry",
-      "e": 28.36,
-      "v": 37.81,
+      "e": 33.75,
+      "v": 44.99,
       "p": 32.5,
       "k": "Öl",
       "u": "sketch://oil?color=%23B8336A",
       "m": 15,
-      "b": "",
+      "b": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/blends/winterberry-15ml-product-large-1720x1350.png",
       "productGroup": "single"
     },
     {
