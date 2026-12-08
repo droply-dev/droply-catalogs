@@ -282,7 +282,7 @@
       "k": "kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/tour-kits/autumn-exclusive-kit-large-1720x1350.png",
       "m": 4,
-      "productGroup": "bundle_lto"
+      "productGroup": "bundle"
     },
      {
       "id": "a25",
@@ -1068,7 +1068,7 @@
       "k": "kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/holiday-mug-cinnamon-5ml-large-1720x1350.png",
       "m": 1,
-      "productGroup": "bundle_lto"
+      "productGroup": "bundle"
     },
     {
       "id": "c42",
@@ -1395,7 +1395,7 @@
       "k": "kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/effervescent-berry-hand--body-lotion-large-760x1350.png",
       "m": 1,
-      "productGroup": "bundle_lto"
+      "productGroup": "bundle"
     },
  {
       "id": "e6",
