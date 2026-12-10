@@ -7,9 +7,9 @@
     "currency": "EUR"
   },
   "templates": {
-    "oil_15ml": "https://github.com/droply-dev/droply-catalogs/blob/main/oil_bottle_template.png?raw=true",
-    "oil_10ml": "https://github.com/droply-dev/droply-catalogs/blob/main/oil_bottle_10ml_template.png?raw=true",
-    "oil_5ml": "https://github.com/droply-dev/droply-catalogs/blob/main/oil_bottle_5ml_template.png?raw=true"
+    "oil_15ml": "https://raw.githubusercontent.com/droply-dev/droply-catalogs/refs/heads/main/oil_bottle_template.png",
+    "oil_10ml": "https://raw.githubusercontent.com/droply-dev/droply-catalogs/refs/heads/main/oil_bottle_10ml_template.png",
+    "oil_5ml": "https://raw.githubusercontent.com/droply-dev/droply-catalogs/refs/heads/main/oil_bottle_5ml_template.png"
   },
   "products": [
     {
