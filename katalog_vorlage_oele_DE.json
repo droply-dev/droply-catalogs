@@ -282,7 +282,7 @@
       "k": "kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/tour-kits/autumn-exclusive-kit-large-1720x1350.png",
       "m": 4,
-      "productGroup": "bundle"
+      "productGroup": "bundle_lto"
     },
      {
       "id": "a25",
@@ -293,7 +293,7 @@
       "k": "x",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/november-sale/november-sale-2023/aluminumdiffusercaps-large-1720x1350.png",
       "m": 3,
-      "productGroup": "accessory"
+      "productGroup": "accessory_lto"
     },
     {
       "id": "a26",
@@ -525,7 +525,7 @@
       "k": "Öl",
       "u": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPAOiqMthG8xZrk-cVYKiBdV3SQf44ywQX6BjgLP_16AHNDPaJ",
       "m": 5,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "b20",
@@ -736,7 +736,7 @@
       "k": "Öl",
       "u": "sketch://oil?color=%23B56576",
       "m": 5,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "c12",
@@ -813,7 +813,7 @@
       "k": "Öl",
       "u": "sketch://oil?color=%23E5989B",
       "m": 10,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "c19",
@@ -903,7 +903,7 @@
       "k": "Öl",
       "u": "sketch://oil?color=%237B9E89",
       "m": 5,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "c27",
@@ -1057,7 +1057,7 @@
       "k": "Öl",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/single-oils/cananga-large-500x1350-eu.png",
       "m": 15,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
         {
       "id": "c41",
@@ -1068,7 +1068,7 @@
       "k": "kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/holiday-mug-cinnamon-5ml-large-1720x1350.png",
       "m": 1,
-      "productGroup": "bundle"
+      "productGroup": "bundle_lto"
     },
     {
       "id": "c42",
@@ -1283,7 +1283,7 @@
       "k": "x",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/november-sale/november-sale-2025/ceramic-ornament-medium-800x630px.png",
       "m": 1,
-      "productGroup": "accessory"
+      "productGroup": "accessory_lto"
     },
 {
       "id": "d18",
@@ -1395,7 +1395,7 @@
       "k": "kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/effervescent-berry-hand--body-lotion-large-760x1350.png",
       "m": 1,
-      "productGroup": "bundle"
+      "productGroup": "bundle_lto"
     },
  {
       "id": "e6",
@@ -1539,7 +1539,7 @@
       "k": "Kit",
       "m": 2,
       "b": "",
-      "productGroup": "bundle"
+      "productGroup": "bundle_lto"
     },
 {
       "id": "f12",
@@ -1563,7 +1563,7 @@
       "k": "Öl",
       "u": "sketch://oil?color=%236B8E23",
       "m": 5,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "g1",
@@ -1718,7 +1718,7 @@
       "k": "Öl",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/helichrysum-touch-large-310x1350-eu.png",
       "m": 10,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "h7",
@@ -1729,7 +1729,7 @@
       "k": "Öl",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2022/himalayanfir-seasonal-large-1720x1350.png",
       "m": 5,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "h8",
@@ -1819,7 +1819,7 @@
       "k": "Kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2025/hope-touch-with-post-card-large-301x1350-eu.png",
       "m": 1,
-      "productGroup": "bundle"
+      "productGroup": "bundle_lto"
     },
 
     {
@@ -2029,7 +2029,7 @@
       "k": "Öl",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/single-oils/lemonmyrtle-5ml-large-1720x1350.png",
       "m": 5,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "l7",
@@ -2106,7 +2106,7 @@
       "k": "kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/travel-toiletries-bag-lemon-eucalyptus-15ml-large-1720x1350.png",
       "m": 1,
-      "productGroup": "bundle"
+      "productGroup": "bundle_lto"
     },
         {
       "id": "l14",
@@ -2463,7 +2463,7 @@
       "k": "Öl",
       "u": "sketch://oil?color=%236D597A",
       "m": 10,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "ö",
@@ -2617,7 +2617,7 @@
       "k": "Kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/post-convention-kits/2026/on-line-convention-kit-1720x1350.png",
       "m": 3,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "o14",
@@ -2662,7 +2662,7 @@
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/orange-bliss-product-large-1720x1350.png",
       "m": 150,
       "b": "",
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
         {
       "id": "o18",
@@ -3208,7 +3208,7 @@
       "k": "Öl",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/november-sale/serenity-10ml-large-1720x1350.png",
       "m": 10,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "s7",
@@ -3428,7 +3428,7 @@
       "k": "Öl",
       "u": "",
       "m": 15,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
    
     {
@@ -3616,7 +3616,7 @@
       "k": "Kit",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2024/bright-and-cosy-trio-seasonal2024-large-1720x1350.png",
       "m": 1,
-      "productGroup": "bundle"
+      "productGroup": "bundle_lto"
     },
 {
       "id": "t12",
@@ -3760,7 +3760,7 @@
       "k": "ml",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/vanilla-dream-hand-cream-large-1720x1350-eu.png",
       "m": 74,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
         {
       "id": "v11",
@@ -3771,7 +3771,7 @@
       "k": "g",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2026/vanilla-dream-lip-balm-large-1720x1350.v2.png",
       "m": 4,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
 
 
@@ -3795,7 +3795,7 @@
       "k": "Öl",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/whisper-touch-large-310x1350-eu.png",
       "m": 10,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "w2",
@@ -3806,7 +3806,7 @@
       "k": "Öl",
       "u": "",
       "m": 5,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "w3",
@@ -3851,7 +3851,7 @@
       "u": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/blends/winterberry-15ml-product-large-1720x1350.png?color=%23B8336A",
       "m": 15,
       "b": "",
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
     {
       "id": "y",
@@ -3906,7 +3906,7 @@
       "k": "Öl",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/essential-oils/single-oils/yuzu-large-1720x1350.png",
       "m": 5,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
         {
       "id": "y5",
@@ -3917,7 +3917,7 @@
       "k": "x",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/limited-time-offer/yarrowpomeyemask-large-1720x1350.png",
       "m": 1,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
         {
       "id": "y6",
@@ -3928,7 +3928,7 @@
       "k": "Öl",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2024/yule-log-seasonal2024-large-1720x1350.png",
       "m": 15,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     },
 
 
@@ -4019,7 +4019,7 @@
       "k": "stk",
       "u": "https://prd-evo-content.doterra.com/europe/images/products/special-offers/holiday/holiday-2023/lemonlimedrops-large-1720x1350.png",
       "m": 30,
-      "productGroup": "single"
+      "productGroup": "single_lto"
     }
 
   ]
