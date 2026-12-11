@@ -200,39 +200,7 @@
       "m": 15,
       "productGroup": "single"
     },
-    {
-      "id": "o19",
-      "n": "Lavendel",
-      "e": 16.50,
-      "v": 22.00,
-      "p": 17.0,
-      "k": "Öl",
-      "u": "sketch://oil?color=%238E6BBF&color2=%23B294DF&color3=%234E3475",
-      "m": 10,
-      "productGroup": "single"
-    },
-    {
-      "id": "o20",
-      "n": "Peppermint",
-      "e": 15.50,
-      "v": 20.67,
-      "p": 16.0,
-      "k": "Öl",
-      "u": "sketch://oil?color=%232B8CBE&color2=%235BB5E5&color3=%23155273",
-      "m": 10,
-      "productGroup": "single"
-    },
-    {
-      "id": "o21",
-      "n": "Frankincense",
-      "e": 46.00,
-      "v": 61.33,
-      "p": 47.5,
-      "k": "Öl",
-      "u": "sketch://oil?color=%23B8893D&color2=%23DCB268&color3=%23634516",
-      "m": 10,
-      "productGroup": "single"
-    },
+    
     {
       "id": "o22",
       "n": "Tea Tree",
